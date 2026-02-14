@@ -115,9 +115,8 @@ No fiduciary relationship is created.
 ## Data Sharing and Third Parties
 
 We use trusted providers, such as:
-- Google Firebase (authentication and storage)
-- Google Gemini (AI processing)
-- Apple (Speech Recognition and App Store payments, if applicable)
+- **Google** (Firebase Authentication, Firestore, Cloud SQL, and Gemini via Firebase AI Logic)
+- **Apple** (Speech Recognition and App Store payments, if applicable)
 
 These providers process data to provide their services and protect data under their own privacy and security policies.
 
@@ -132,7 +131,7 @@ We do not sell or rent personal data.
 ### On Your Device
 Some app state may be stored locally to support app features. Deleting the app removes local data (subject to iOS backups/restores).
 
-### In Firebase (Firestore) and Google Cloud SQL (Backend Sync)
+### In Google (Firestore and Cloud SQL)
 Your plan data is stored while your account is active to provide the service.
 
 ### Inactivity Deletion (12 months)
@@ -163,7 +162,7 @@ To exercise your rights, email us at the address below. We will verify your requ
 
 ### Revoke Consent
 - **Voice:** You can deny or revoke microphone and speech permissions at any time in iOS Settings.
-- **AI:** You can revoke AI consent at any time in the app settings (or by signing out and declining AI consent when prompted again). When AI consent is off, we do not send your text to Gemini.
+- **AI:** You can revoke AI consent by signing out and declining AI consent when prompted again. When AI consent is off, we do not send your text to Gemini.
 
 ### Request Deletion
 - **On-device:** Delete the app to remove locally stored data (subject to iOS backups/restores).
