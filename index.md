@@ -10,11 +10,12 @@ Finatics (“Finatics,” “we,” “us”) is an iOS app that helps you build
 - **Account required:** Finatics requires an account (email + password) to work.
 - **Cloud storage:** Your plan data is stored in **Google Firebase** (Firestore).
 - **Backend sync / SQL storage:** Some plan data may also be stored in a **Google Cloud SQL** database through our backend synchronization services.
-- **AI is optional:** AI features use **Google Gemini** to generate guidance **only when you request it**.
-- **Voice is optional:** Voice input uses **Apple Speech Recognition** **only if you enable it**.
-- **No selling / no ad tracking:** We do **not** sell your data and we do **not** use advertising trackers.
-- **Deletion controls:** You can request deletion at any time.
-- **Inactivity deletion:** If your account is **inactive for 12 months**, we delete or de-identify your stored Finatics account data (unless we must retain certain records for legal or security reasons).
+- **AI features require permission:** AI features use **Google Gemini** to generate guidance **only if you grant permission**. Some features may be unavailable if you don’t enable AI.
+- **Voice is optional:** Voice input uses **Apple Speech Recognition** only if you enable it.
+- **No selling / no ad tracking:** We do not sell your data and we do not use advertising trackers.
+- **No “tracking” (ATT/IDFA):** We do not collect data for cross-app advertising, do not share data with data brokers, and do not use the Advertising Identifier (IDFA). Therefore, we do not use App Tracking Transparency prompts.
+- **Account deletion by request:** You can request account deletion by emailing us.
+- **Inactivity deletion:** If your account is inactive for 12 months, we delete or de-identify your stored Finatics account data (unless we must retain certain records for legal or security reasons).
 
 ---
 
@@ -44,7 +45,9 @@ Finatics may store certain plan artifacts (such as plan summaries and action pla
 **Why:** To keep your plan consistent across sessions/devices and support server-side syncing and reliability.
 
 ### 5) AI Processing (Google Gemini via Firebase AI Logic)
-When you use AI features, we send text data to **Google Gemini** (through Firebase AI Logic).
+When you use AI features, we may send text data to **Google Gemini** (through Firebase AI Logic).
+
+**Before first AI transmission:** Before the first time we send any of your text to Google Gemini, Finatics shows an in-app disclosure and asks for your permission. If you do not agree, AI features remain disabled and we do not send your text to Gemini.
 
 **What may be sent:**
 - Your input text (questions, onboarding responses, chat messages)
@@ -53,7 +56,7 @@ When you use AI features, we send text data to **Google Gemini** (through Fireba
 
 **Why:** To generate AI responses and planning guidance you request.
 
-**Gemini retention:** Google may retain submitted text and outputs for up to **55 days** for abuse monitoring, per Gemini API policies.
+**Gemini retention:** Google may retain submitted text and outputs for a limited period (e.g., up to **55 days**) for abuse monitoring, according to Google’s policies.
 
 ### 6) Voice Input (Apple Speech Recognition)
 If enabled, we process audio through Apple’s Speech Recognition.
@@ -84,7 +87,7 @@ We use your data to:
 - Provide app functionality (account login, plan storage, progress tracking)
 - Generate your financial plan and action steps
 - Show progress, reminders, and daily recommended steps
-- Enable AI features when requested
+- Enable AI features when requested (and only when AI consent is on)
 - Provide customer support (if you contact us)
 - Maintain security and prevent abuse
 
@@ -136,7 +139,7 @@ Your plan data is stored while your account is active to provide the service.
 If your account is inactive for 12 months (no sign-in activity), we delete or de-identify your stored Finatics account data, including related Firestore/SQL records, unless we must retain certain records for legal or security reasons.
 
 ### Deletion Requests
-You may request deletion of your account and stored Finatics data by contacting us (see Contact). We verify ownership before deletion.
+You can request account deletion by emailing us at the address in the Contact section. We verify ownership before deletion.
 
 ### Third-Party Retention
 Google and Apple may retain data according to their own policies (including Gemini abuse monitoring retention). We cannot directly delete data retained by those providers; please refer to their policies.
@@ -160,7 +163,7 @@ To exercise your rights, email us at the address below. We will verify your requ
 
 ### Revoke Consent
 - **Voice:** You can deny or revoke microphone and speech permissions at any time in iOS Settings.
-- **AI:** You can stop AI processing at any time by not using AI features.
+- **AI:** You can revoke AI consent at any time in the app settings (or by signing out and declining AI consent when prompted again). When AI consent is off, we do not send your text to Gemini.
 
 ### Request Deletion
 - **On-device:** Delete the app to remove locally stored data (subject to iOS backups/restores).
